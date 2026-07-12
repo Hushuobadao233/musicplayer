@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">云音乐</string>
+
+    <string name="login">登录</string>
+    <string name="register">注册</string>
+    <string name="phone_number">手机号</string>
+    <string name="password">密码</string>
+    <string name="confirm_password">确认密码</string>
+    <string name="verification_code">验证码</string>
+    <string name="get_code">获取验证码</string>
+    <string name="resend_code">重新发送</string>
+    <string name="remember_password">记住密码</string>
+    <string name="forgot_password">忘记密码？</string>
+    <string name="no_account">还没有账号？</string>
+    <string name="has_account">已有账号？</string>
+    <string name="go_login">去登录</string>
+    <string name="go_register">立即注册</string>
+    <string name="reset_password">重置密码</string>
+    <string name="new_password">新密码</string>
+
+    <string name="home">首页</string>
+    <string name="discover">发现</string>
+    <string name="local_download">本地下载</string>
+    <string name="my_favorite">我喜欢</string>
+    <string name="profile">个人</string>
+    <string name="search">搜索音乐、歌手</string>
+    <string name="settings">设置</string>
+
+    <string name="nickname">昵称</string>
+    <string name="avatar">头像</string>
+    <string name="birthday">生日</string>
+    <string name="gender">性别</string>
+    <string name="male">男</string>
+    <string name="female">女</string>
+    <string name="secret">不愿透露</string>
+    <string name="account_management">账号管理</string>
+    <string name="edit_profile">编辑资料</string>
+    <string name="change_password">修改密码</string>
+    <string name="logout">退出登录</string>
+
+    <string name="background_custom">自定义背景</string>
+    <string name="select_image">选择图片</string>
+    <string name="blur_background">模糊背景</string>
+    <string name="scale_type">缩放方式</string>
+    <string name="scale_fit_center">适应居中</string>
+    <string name="scale_center_crop">填充裁剪</string>
+    <string name="scale_fit_xy">拉伸填充</string>
+
+    <string name="create_playlist">新建收藏夹</string>
+    <string name="playlist_name">收藏夹名称</string>
+    <string name="add_to_playlist">添加到收藏夹</string>
+    <string name="my_favorites">我喜欢的音乐</string>
+    <string name="local_music">本地音乐</string>
+    <string name="downloaded">已下载</string>
+
+    <string name="search_hint">搜索音乐、歌手、专辑</string>
+    <string name="search_song">搜歌曲</string>
+    <string name="search_artist">搜歌手</string>
+    <string name="download">下载</string>
+    <string name="playing">正在播放</string>
+    <string name="pause">暂停</string>
+    <string name="play">播放</string>
+    <string name="next_song">下一首</string>
+    <string name="prev_song">上一首</string>
+
+    <string name="guide_title_1">欢迎使用云音乐</string>
+    <string name="guide_desc_1">海量正版音乐，随时随地畅听无限</string>
+    <string name="guide_title_2">本地上传与搜索</string>
+    <string name="guide_desc_2">支持本地音乐读取，联网搜索更多好歌</string>
+    <string name="guide_title_3">收藏喜欢的音乐</string>
+    <string name="guide_desc_3">一键添加到「我喜欢」，创建专属收藏夹</string>
+    <string name="start_use">开始使用</string>
+    <string name="skip">跳过</string>
+
+    <string name="please_enter_phone">请输入手机号</string>
+    <string name="please_enter_valid_phone">请输入正确的手机号</string>
+    <string name="please_enter_password">请输入密码</string>
+    <string name="password_length_error">密码长度6-20位</string>
+    <string name="password_not_match">两次密码不一致</string>
+    <string name="please_enter_code">请输入验证码</string>
+    <string name="code_sent">验证码已发送</string>
+    <string name="register_success">注册成功</string>
+    <string name="login_success">登录成功</string>
+    <string name="password_changed">密码修改成功</string>
+    <string name="save_success">保存成功</string>
+    <string name="save">保存</string>
+
+    <string name="permission_storage_denied">需要存储权限才能读取本地音乐</string>
+    <string name="permission_storage_rationale">应用需要存储权限来读取和管理本地音乐文件</string>
+    <string name="no_music_found">暂无音乐文件</string>
+    <string name="no_search_result">未找到相关结果</string>
+
+    <string name="male_default">他</string>
+    <string name="female_default">她</string>
+    <string name="secret_default">用户</string>
+
+    <string name="pick_image">选择背景图片</string>
+    <string name="reset_background">恢复默认纯白背景</string>
+    <string name="background_settings">背景设置</string>
+    <string name="blur_background_sub">开启后背景图片将应用高斯模糊</string>
+    <string name="blur_radius">模糊强度</string>
+    <string name="scale_fill">填充</string>
+    <string name="scale_center">居中</string>
+    <string name="scale_stretch">拉伸</string>
+
+    <string name="nickname_hint">给自己取个昵称吧</string>
+    <string name="birthday_empty">未设置</string>
+    <string name="gender_male">男</string>
+    <string name="gender_female">女</string>
+    <string name="gender_secret">不愿透露</string>
+    <string name="account_manager">账号管理</string>
+</resources>

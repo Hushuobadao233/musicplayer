@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#5B8DEF</color>
+    <color name="primary_light">#8DB4F5</color>
+    <color name="primary_dark">#3A6FD9</color>
+    <color name="secondary">#7CC4A5</color>
+    <color name="secondary_light">#A7DCC4</color>
+    <color name="accent">#FF8A65</color>
+    <color name="accent_light">#FFAB91</color>
+
+    <color name="background">#FFFFFF</color>
+    <color name="surface">#F8F9FB</color>
+    <color name="surface_elevated">#FFFFFF</color>
+    <color name="card_background">#F5F7FA</color>
+
+    <color name="text_primary">#1F2937</color>
+    <color name="text_secondary">#6B7280</color>
+    <color name="text_hint">#9CA3AF</color>
+    <color name="text_disabled">#D1D5DB</color>
+
+    <color name="divider">#E5E7EB</color>
+    <color name="border">#E5E7EB</color>
+
+    <color name="success">#10B981</color>
+    <color name="warning">#F59E0B</color>
+    <color name="error">#EF4444</color>
+    <color name="info">#3B82F6</color>
+
+    <color name="like_red">#EF4444</color>
+    <color name="default_avatar_green">#10B981</color>
+
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="transparent">#00000000</color>
+    <color name="overlay_half">#80000000</color>
+    <color name="search_bar_background">#F0F2F5</color>
+    <color name="danger_background">#FCEAEA</color>
+    <color name="danger_text">#D72C2C</color>
+    <color name="white_95">#F2FFFFFF</color>
+</resources>
